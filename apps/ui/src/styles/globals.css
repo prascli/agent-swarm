@@ -506,9 +506,10 @@ button[data-slot="sidebar-rail"] {
   transition: none !important;
 }
 
-/* Nav toggled by a route or a panel, set by use-collapse-nav-while.ts for
- * two frames: route changes get no animation (DESIGN.md § Motion). A click
- * on the nav buttons or Cmd+B keeps the 200ms rail transition. Un-layered,
+/* Nav toggled by a route, a panel or Cmd+B, set by lib/nav-instant.ts for
+ * two frames: route changes and keyboard shortcuts get no animation
+ * (DESIGN.md § Motion). A click on the nav buttons keeps the 200ms rail
+ * transition. Un-layered,
  * so it outranks the sidebar's layered transition utilities. */
 .nav-instant [data-slot="sidebar-gap"],
 .nav-instant [data-slot="sidebar-container"],
